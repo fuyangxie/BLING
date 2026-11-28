@@ -8,6 +8,13 @@
 > BLING is a BASH library.  It contains a collection of functions useful for BASH scripts.
 <hr>
 
+<h3>Project Status</h3>
+<p>
+  <!-- SHELLCHECK_COMPLIANCE_START --> <strong>Shellcheck Date Of Compliance:</strong> Pending Execution <!-- SHELLCHECK_COMPLIANCE_END -->
+</p>
+
+<hr>
+
 > [!WARNING]
 > This code is highly experiemental and has NOT been fully implemented or tested.
 <hr>
